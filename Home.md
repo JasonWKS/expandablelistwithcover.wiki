@@ -1,0 +1,5 @@
+Welcome to the expandablelistwithcover wiki!
+![初始状态](expandablelistwithcover/images/Screenshot_2018-03-23-17-04-35-128_com.dulesz.lis.png)
+![中间随意一行，往下扩展](expandablelistwithcover/images/Screenshot_2018-03-23-17-04-41-745_com.dulesz.lis.png)
+![展开靠近底部的某一行，列表向上弹，该项向下扩展，始终保持该行的底部完整显示](expandablelistwithcover/images/Screenshot_2018-03-23-17-04-49-808_com.dulesz.lis.png)
+![展开最后一行，列表整体往上弹，始终保持最后一行的底部完整显示](expandablelistwithcover/images/Screenshot_2018-03-23-17-05-18-117_com.dulesz.lis.png)
